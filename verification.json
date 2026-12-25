@@ -1,0 +1,32 @@
+{
+  "data_quality": {
+    "unique_rows": 96,
+    "balanced_grain": [
+      6,
+      4,
+      4
+    ],
+    "positive_denominators": true,
+    "sites_servis_le_sites_cibles": true
+  },
+  "independent_csv_computation": "PASS: total, all quarter/sector/province metrics and selected scenario",
+  "formula_structure": "PASS: 96 × 3 row formulas, all KPI formulas, table, 2 native charts and 3 validated selectors",
+  "cached_excel": "PASS: KPI, matrix, charts and no Excel error cells",
+  "recalculated_default": "PASS: independently recalculated with LibreOffice Calc",
+  "recalculated_filtered": "PASS: Kinshasa / Santé / T3, all eight KPI, auxiliary chart/matrix formulas, no error cells",
+  "selected_example": {
+    "budget_usd": 40600,
+    "depenses_usd": 32917,
+    "ecart_usd": -7683,
+    "execution_financiere": 0.8107635467980295,
+    "realisation_physique_moyenne": 0.9363557105492589,
+    "objectif_atteint_part": 0.0,
+    "couverture_sites": 0.8,
+    "sites_cibles_trimestres": 15,
+    "sites_servis_trimestres": 12,
+    "ecart_financier_physique_pp": -12.55921637512294,
+    "observations": 1,
+    "cout_par_unite_usd": 15.324487895716945,
+    "unite_physique": "consultations"
+  }
+}

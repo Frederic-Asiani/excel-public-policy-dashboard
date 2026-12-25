@@ -1,0 +1,97 @@
+programme_id,province,secteur,trimestre,budget_usd,depenses_usd,cible_physique,realise_physique,sites_cibles,sites_servis,unite_physique
+P01-01-01,Kinshasa,Éducation,T1,31700,30662,1098,1269,11,9,séances-élèves
+P01-01-02,Kinshasa,Éducation,T2,38500,34002,1310,1241,13,12,séances-élèves
+P01-01-03,Kinshasa,Éducation,T3,39900,41119,1444,1724,17,14,séances-élèves
+P01-01-04,Kinshasa,Éducation,T4,43900,38282,1595,1669,15,15,séances-élèves
+P01-02-01,Kinshasa,Santé,T1,43700,46900,2498,2588,11,11,consultations
+P01-02-02,Kinshasa,Santé,T2,50100,41197,2727,2608,17,15,consultations
+P01-02-03,Kinshasa,Santé,T3,40600,32917,2294,2148,15,12,consultations
+P01-02-04,Kinshasa,Santé,T4,46800,47318,2680,3012,9,9,consultations
+P01-03-01,Kinshasa,Eau,T1,39400,38641,194,209,17,16,raccordements
+P01-03-02,Kinshasa,Eau,T2,48100,44638,222,204,11,10,raccordements
+P01-03-03,Kinshasa,Eau,T3,49200,51326,236,241,12,11,raccordements
+P01-03-04,Kinshasa,Eau,T4,48500,43567,234,272,14,13,raccordements
+P01-04-01,Kinshasa,Voirie,T1,24900,20710,525,541,16,16,mètres de voie
+P01-04-02,Kinshasa,Voirie,T2,22600,21168,488,531,10,9,mètres de voie
+P01-04-03,Kinshasa,Voirie,T3,26900,29373,556,532,11,8,mètres de voie
+P01-04-04,Kinshasa,Voirie,T4,28000,28208,602,699,14,10,mètres de voie
+P02-01-01,Kongo Central,Éducation,T1,34900,38731,1215,1250,16,15,séances-élèves
+P02-01-02,Kongo Central,Éducation,T2,28000,25080,1050,881,13,13,séances-élèves
+P02-01-03,Kongo Central,Éducation,T3,29400,24016,1079,978,9,9,séances-élèves
+P02-01-04,Kongo Central,Éducation,T4,34000,30396,1267,1344,11,10,séances-élèves
+P02-02-01,Kongo Central,Santé,T1,34300,33936,1922,1769,14,13,consultations
+P02-02-02,Kongo Central,Santé,T2,35800,35884,1911,2114,16,12,consultations
+P02-02-03,Kongo Central,Santé,T3,35500,36733,1996,1838,17,17,consultations
+P02-02-04,Kongo Central,Santé,T4,45600,46511,2493,2373,19,15,consultations
+P02-03-01,Kongo Central,Eau,T1,31300,30074,153,151,12,11,raccordements
+P02-03-02,Kongo Central,Eau,T2,29900,28341,150,170,10,10,raccordements
+P02-03-03,Kongo Central,Eau,T3,39900,41347,191,198,16,14,raccordements
+P02-03-04,Kongo Central,Eau,T4,40800,36851,194,202,11,10,raccordements
+P02-04-01,Kongo Central,Voirie,T1,20400,20119,440,348,11,11,mètres de voie
+P02-04-02,Kongo Central,Voirie,T2,22400,21283,496,430,12,11,mètres de voie
+P02-04-03,Kongo Central,Voirie,T3,22500,18575,521,495,14,14,mètres de voie
+P02-04-04,Kongo Central,Voirie,T4,24000,21913,540,519,15,14,mètres de voie
+P03-01-01,Kwilu,Éducation,T1,25500,27057,949,895,15,12,séances-élèves
+P03-01-02,Kwilu,Éducation,T2,24600,22907,906,964,17,13,séances-élèves
+P03-01-03,Kwilu,Éducation,T3,27800,30659,1047,1113,20,16,séances-élèves
+P03-01-04,Kwilu,Éducation,T4,30700,28283,1016,1146,18,14,séances-élèves
+P03-02-01,Kwilu,Santé,T1,27500,27888,1578,1195,17,16,consultations
+P03-02-02,Kwilu,Santé,T2,31300,32070,1754,1689,17,16,consultations
+P03-02-03,Kwilu,Santé,T3,35700,36362,1966,1584,20,16,consultations
+P03-02-04,Kwilu,Santé,T4,39500,40703,2314,2340,10,8,consultations
+P03-03-01,Kwilu,Eau,T1,27200,24512,120,95,16,13,raccordements
+P03-03-02,Kwilu,Eau,T2,33100,31320,153,149,18,17,raccordements
+P03-03-03,Kwilu,Eau,T3,32300,26244,154,168,10,8,raccordements
+P03-03-04,Kwilu,Eau,T4,39900,39896,178,148,16,14,raccordements
+P03-04-01,Kwilu,Voirie,T1,17100,13778,359,281,20,15,mètres de voie
+P03-04-02,Kwilu,Voirie,T2,18100,16127,376,331,19,15,mètres de voie
+P03-04-03,Kwilu,Voirie,T3,17900,18932,404,361,14,12,mètres de voie
+P03-04-04,Kwilu,Voirie,T4,19000,20649,410,446,17,16,mètres de voie
+P04-01-01,Haut-Katanga,Éducation,T1,34200,30318,1158,1077,12,9,séances-élèves
+P04-01-02,Haut-Katanga,Éducation,T2,36400,35317,1287,1293,11,10,séances-élèves
+P04-01-03,Haut-Katanga,Éducation,T3,36900,34769,1369,1462,19,15,séances-élèves
+P04-01-04,Haut-Katanga,Éducation,T4,38500,43470,1443,1556,14,13,séances-élèves
+P04-02-01,Haut-Katanga,Santé,T1,31200,30406,1838,1585,11,11,consultations
+P04-02-02,Haut-Katanga,Santé,T2,47300,39988,2500,2519,14,11,consultations
+P04-02-03,Haut-Katanga,Santé,T3,48400,46717,2697,2913,21,19,consultations
+P04-02-04,Haut-Katanga,Santé,T4,41500,40671,2333,2240,13,13,consultations
+P04-03-01,Haut-Katanga,Eau,T1,38100,41413,185,205,14,14,raccordements
+P04-03-02,Haut-Katanga,Eau,T2,40300,33580,185,176,19,16,raccordements
+P04-03-03,Haut-Katanga,Eau,T3,42900,47396,190,210,15,15,raccordements
+P04-03-04,Haut-Katanga,Eau,T4,43600,44799,205,227,16,14,raccordements
+P04-04-01,Haut-Katanga,Voirie,T1,24000,21748,543,503,16,14,mètres de voie
+P04-04-02,Haut-Katanga,Voirie,T2,22400,17997,493,467,20,17,mètres de voie
+P04-04-03,Haut-Katanga,Voirie,T3,26600,29156,577,608,19,19,mètres de voie
+P04-04-04,Haut-Katanga,Voirie,T4,24700,24224,549,594,12,11,mètres de voie
+P05-01-01,Nord-Kivu,Éducation,T1,24000,19377,888,880,19,14,séances-élèves
+P05-01-02,Nord-Kivu,Éducation,T2,25300,26980,912,884,19,15,séances-élèves
+P05-01-03,Nord-Kivu,Éducation,T3,31200,31134,1044,1044,17,16,séances-élèves
+P05-01-04,Nord-Kivu,Éducation,T4,33000,36869,1218,1132,15,12,séances-élèves
+P05-02-01,Nord-Kivu,Santé,T1,31900,31454,1836,1506,18,18,consultations
+P05-02-02,Nord-Kivu,Santé,T2,34600,35374,1973,1613,15,12,consultations
+P05-02-03,Nord-Kivu,Santé,T3,33600,29608,1895,1758,20,15,consultations
+P05-02-04,Nord-Kivu,Santé,T4,38700,43341,2047,1687,19,15,consultations
+P05-03-01,Nord-Kivu,Eau,T1,31600,31126,152,119,13,11,raccordements
+P05-03-02,Nord-Kivu,Eau,T2,31600,31831,153,145,14,11,raccordements
+P05-03-03,Nord-Kivu,Eau,T3,36100,30907,173,175,16,16,raccordements
+P05-03-04,Nord-Kivu,Eau,T4,37000,33291,169,162,22,20,raccordements
+P05-04-01,Nord-Kivu,Voirie,T1,20900,18387,438,351,19,14,mètres de voie
+P05-04-02,Nord-Kivu,Voirie,T2,20500,16762,453,394,19,17,mètres de voie
+P05-04-03,Nord-Kivu,Voirie,T3,19900,19506,464,355,22,15,mètres de voie
+P05-04-04,Nord-Kivu,Voirie,T4,20400,22543,483,419,18,14,mètres de voie
+P06-01-01,Sankuru,Éducation,T1,23900,24827,855,778,16,12,séances-élèves
+P06-01-02,Sankuru,Éducation,T2,26200,21809,875,790,13,10,séances-élèves
+P06-01-03,Sankuru,Éducation,T3,23300,19388,864,796,19,17,séances-élèves
+P06-01-04,Sankuru,Éducation,T4,26500,29628,898,725,15,12,séances-élèves
+P06-02-01,Sankuru,Santé,T1,25800,27585,1398,1277,15,13,consultations
+P06-02-02,Sankuru,Santé,T2,27300,27264,1529,1172,18,17,consultations
+P06-02-03,Sankuru,Santé,T3,34000,36901,1771,1292,13,11,consultations
+P06-02-04,Sankuru,Santé,T4,31700,26701,1798,1484,14,10,consultations
+P06-03-01,Sankuru,Eau,T1,22300,24713,103,84,13,10,raccordements
+P06-03-02,Sankuru,Eau,T2,28200,29652,138,121,23,16,raccordements
+P06-03-03,Sankuru,Eau,T3,25700,26685,121,113,23,17,raccordements
+P06-03-04,Sankuru,Eau,T4,30500,34372,146,130,18,16,raccordements
+P06-04-01,Sankuru,Voirie,T1,14800,15879,330,272,18,13,mètres de voie
+P06-04-02,Sankuru,Voirie,T2,15700,16380,333,304,15,14,mètres de voie
+P06-04-03,Sankuru,Voirie,T3,18200,15810,381,271,21,17,mètres de voie
+P06-04-04,Sankuru,Voirie,T4,18900,17420,436,430,19,14,mètres de voie
