@@ -1,5 +1,9 @@
+![Suivi des programmes publics — Freddy Asiani](docs/banner.svg)
+
 # Tableau de bord Excel — Suivi des programmes publics
 **Freddy Asiani | Data Analytics Studio | Finance & politiques publiques**
+
+[Profil GitHub](https://github.com/Frederic-Asiani) · [Travaux sélectionnés](https://frederic-asiani.github.io/index.html#selection) · [Étude détaillée](https://frederic-asiani.github.io/projets/11-excel-programmes-publics/)
 
 ## Étude de cas
 
