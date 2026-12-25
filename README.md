@@ -75,3 +75,9 @@ The three selectors filter KPI cards by province, sector and quarter. Two native
 
 ---
 **Freddy Asiani — Data Analytics Studio 2027** · [Portfolio](https://frederic-asiani.github.io/) · [LinkedIn](https://www.linkedin.com/in/freddy-asiani/)
+
+## Contrôle qualité & périmètre / Quality review
+
+Simulation assistée ; les 175 combinaisons de filtres ont été recalculées indépendamment. Les données ne permettent pas d’évaluer une administration réelle. Valider les dénominateurs, protéger les cellules calculées et étendre les plages au-delà de 1 001 lignes avant usage opérationnel.
+
+[Contrôles réalisés, limites et améliorations](https://frederic-asiani.github.io/projets/11-excel-programmes-publics/#qualite).
